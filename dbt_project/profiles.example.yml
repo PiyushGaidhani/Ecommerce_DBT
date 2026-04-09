@@ -1,0 +1,12 @@
+dbt_ecomm:
+  outputs:
+    dev:
+      dbname: "{{ env_var('POSTGRES_DB', 'e-comm') }}"
+      host: postgres
+      pass: "{{ env_var('POSTGRES_PASSWORD', 'Pass@123') }}"
+      port: "{{ env_var('POSTGRES_PORT', '5432') | as_number }}"
+      schema: "{{ env_var('DBT_SCHEMA', 'dev_schema') }}"
+      threads: 4
+      type: postgres
+      user: "{{ env_var('POSTGRES_USER', 'Piyush') }}"
+  target: dev

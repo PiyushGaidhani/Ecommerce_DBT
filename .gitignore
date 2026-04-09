@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local dbt configuration and generated artifacts
+dbt_project/.dbt/
+dbt_project/logs/
+dbt_project/dbt_ecomm/logs/
+dbt_project/dbt_ecomm/target/
+dbt_project/dbt_ecomm/dbt_packages/
+
+# Python cache
+data-source/__pycache__/
+
+# Environment files
+.env
